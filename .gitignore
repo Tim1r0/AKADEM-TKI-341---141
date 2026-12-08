@@ -1,0 +1,28 @@
+# IDE
+.idea/
+.vscode/
+.vs/
+
+# C / C++ build artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+x64/
+x86/
+Debug/
+Release/
+cmake-build-*/
+
+# LaTeX temporary files
+*.aux
+*.log
+*.toc
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
